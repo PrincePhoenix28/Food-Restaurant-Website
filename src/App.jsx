@@ -1,6 +1,10 @@
+import Navbar from "./components/Navbar/Navbar";
+
 function App() {
-  return (<>
-  
-  </>)
+  return (
+    <>
+      <Navbar />
+    </>
+  );
 }
-export default App();
+export default App;

@@ -1,0 +1,50 @@
+nav{
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .logo{
+    width: 120px;
+}
+nav ul,nav .navbar-right{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+nav ul li{
+    border-bottom: 2px solid white;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+.navbar-cart-icon img,.navbar-right .search-icon{
+    cursor: pointer;
+}
+.navbar-right .navbar-cart-icon{
+    position: relative;
+}
+.navbar-right .navbar-cart-icon .dot{
+    height: 10px;
+    width: 10px;
+    background-color: tomato;
+    position: absolute;
+    border-radius: 5px;
+    top: -8px;
+    right: -8px;
+}
+.navbar-right button{
+    padding: 8px 16px;
+    background-color: transparent;
+    border: 1px solid gray;
+    transition:all 0.4s;
+    cursor: pointer;
+}
+
+.navbar-right button:hover{
+    background-color: rgb(240, 240, 240);
+}
+
+nav .active{
+    border-bottom: 2px solid black;
+}
